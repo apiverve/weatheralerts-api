@@ -46,8 +46,9 @@ paths:
             type: string
           required: false
           description: >-
-            Two-letter US state or territory code (e.g., MO) for every alert in
-            effect across it. Used when lat and lon are not sent
+            Two-letter US state or territory code (e.g., MO), or the full state
+            name (e.g., Missouri, Puerto Rico), for every alert in effect across
+            it. Used when lat and lon are not sent
           example: TX
       responses:
         '200':
